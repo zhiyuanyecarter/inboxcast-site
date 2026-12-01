@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InboxCast privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+</style>
+</head>
+<body>
+<h1>InboxCast privacy policy</h1>
+<p>Last updated: December 1, 2026</p>
+
+<p>InboxCast is a personal tool that turns email newsletters into a private audio digest. It runs on the user's own computer. There is no InboxCast server, and the developer does not receive or see anyone's email.</p>
+
+<h2>What InboxCast accesses</h2>
+<ul>
+  <li><strong>Gmail, read-only.</strong> With the user's permission, InboxCast uses the Gmail API scope <code>https://www.googleapis.com/auth/gmail.readonly</code> to read the messages under one label the user chooses (for example <em>Newsletters</em>), and the account's email address to confirm which account is connected.</li>
+  <li>It does not send, delete, modify or label email, and it does not read messages outside the chosen label.</li>
+</ul>
+
+<h2>How the data is used</h2>
+<ul>
+  <li>Each newsletter is cleaned (ads, tracking links and footers removed) and summarized into a short spoken script.</li>
+  <li>The script is turned into audio and saved as an episode for the user to listen to.</li>
+  <li>Gmail data is used only to provide this feature to the user who connected their account. It is not used for advertising, not sold, and not used to train AI models.</li>
+</ul>
+
+<h2>Where the data goes</h2>
+<ul>
+  <li><strong>On the user's computer:</strong> the sign-in token (<code>token.json</code>), downloaded newsletters, scripts, audio episodes, and a list of processed message IDs. The user can delete these at any time.</li>
+  <li><strong>The AI summarizer the user chooses:</strong> the cleaned text of each newsletter is sent to that provider's API to write the summary. The default is DeepSeek; Anthropic (Claude) can be chosen instead. Each provider's own privacy policy applies to that request.</li>
+  <li><strong>The text-to-speech engine the user chooses:</strong> the default, Kokoro, runs entirely on the user's computer. If the user picks an online engine (Microsoft Edge TTS or OpenAI), the summary text is sent to that service to be read aloud.</li>
+  <li>Nothing is shared with anyone else.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>InboxCast's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing access and deleting data</h2>
+<ul>
+  <li>Revoke InboxCast's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Delete <code>token.json</code> and the InboxCast folder to remove all locally stored data.</li>
+</ul>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the "Last updated" date above will change. Questions can be raised as an issue in the GitHub repository that hosts this page.</p>
+
+<p><a href="index.html">InboxCast home</a></p>
+</body>
+</html>
